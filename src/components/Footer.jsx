@@ -117,7 +117,7 @@ function Footer() {
 
         <div className="flex items-center justify-center gap-2 text-xs md:text-base text-white/60 text-center">
           <Icon icon="mdi:map-marker-outline" className="w-5 h-5 text-accent-1 shrink-0" />
-          <p>Sub Office: 640 Morrison Street, Edinburgh, EH3 8BL, United Kingdom</p>
+          <p>Sub Office: 58 MorrisonStreet, Edinburgh, EH3 8BL, United Kingdom</p>
         </div>
 
         {/* <div className="flex items-center justify-center gap-2 text-xs md:text-base text-white/60 text-center">

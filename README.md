@@ -18,26 +18,26 @@ Founded in 2020, EazyMarkets has grown into a full-service online trading brand 
 
 EazyMarkets gives clients access to a broad range of global markets from a single account:
 
-| Market | Examples |
-|---|---|
-| **Forex** | EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD |
-| **Commodities** | Gold, Silver, Crude Oil (WTI & Brent), Natural Gas, Copper |
-| **Indices** | S&P 500, Nasdaq 100, Dow Jones, DAX 40, FTSE 100, Nikkei 225 |
-| **Crypto** | Bitcoin, Ethereum, BNB, Solana, XRP, Cardano |
-| **Stocks** | Apple, Microsoft, Alphabet, Amazon, Tesla, Nvidia |
+| Market          | Examples                                                     |
+| --------------- | ------------------------------------------------------------ |
+| **Forex**       | EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD         |
+| **Commodities** | Gold, Silver, Crude Oil (WTI & Brent), Natural Gas, Copper   |
+| **Indices**     | S&P 500, Nasdaq 100, Dow Jones, DAX 40, FTSE 100, Nikkei 225 |
+| **Crypto**      | Bitcoin, Ethereum, BNB, Solana, XRP, Cardano                 |
+| **Stocks**      | Apple, Microsoft, Alphabet, Amazon, Tesla, Nvidia            |
 
 ## Account Types
 
 Whatever your experience level or capital, EazyMarkets offers an account tier designed around your trading style and the level of support you need:
 
-| Account | Minimum Deposit | Leverage | Highlights |
-|---|---|---|---|
-| **Essential** | $100 | Up to 1:100 | Beginner-friendly access with starter education and platform walkthroughs |
-| **Classic** | $250 | Up to 1:200 | Full market access, daily signals, and guided onboarding |
-| **Advanced** | $1,000 | Up to 1:300 | Advanced signals, stronger risk tools, and broader strategy access |
-| **Professional** | $10,000 | Up to 1:500 | Professional conditions, premium analytics, and dedicated support |
-| **Signature** | $25,000 | Up to 1:800 | Institutional-style tools, enhanced execution, and a personal account manager |
-| **Prestige** | $100,000 | Up to 1:1000 | Full AI suite, top-tier execution, and a private strategy consultation |
+| Account          | Minimum Deposit | Leverage     | Highlights                                                                    |
+| ---------------- | --------------- | ------------ | ----------------------------------------------------------------------------- |
+| **Essential**    | $100            | Up to 1:100  | Beginner-friendly access with starter education and platform walkthroughs     |
+| **Classic**      | $250            | Up to 1:200  | Full market access, daily signals, and guided onboarding                      |
+| **Advanced**     | $1,000          | Up to 1:300  | Advanced signals, stronger risk tools, and broader strategy access            |
+| **Professional** | $10,000         | Up to 1:500  | Professional conditions, premium analytics, and dedicated support             |
+| **Signature**    | $25,000         | Up to 1:800  | Institutional-style tools, enhanced execution, and a personal account manager |
+| **Prestige**     | $100,000        | Up to 1:1000 | Full AI suite, top-tier execution, and a private strategy consultation        |
 
 ## AI Trading Bots
 
@@ -62,7 +62,7 @@ EazyMarkets runs a global Introducing Broker (IB) partner program built for educ
 
 ## Trust & Security
 
-EazyMarkets is operated by **Eazy Services Limited** (UK company number [16156758](https://find-and-update.company-information.service.gov.uk/company/16156758)), headquartered at 89 Church Road, Redfield, Bristol, England, with a secondary office at 640 Morrison Street, Edinburgh, United Kingdom.
+EazyMarkets is operated by **Eazy Services Limited** (UK company number [16156758](https://find-and-update.company-information.service.gov.uk/company/16156758)), headquartered at 89 Church Road, Redfield, Bristol, England, with a secondary office at 58 MorrisonStreet, Edinburgh, United Kingdom.
 
 We are committed to transparency and responsible trading:
 
@@ -71,14 +71,14 @@ We are committed to transparency and responsible trading:
 - **Norton**-secured customer and data protection
 - Built-in risk tools including stop-loss functionality, exposure limits, and monitoring dashboards
 
-*Trading forex and CFDs is complex and carries a high risk of rapid loss due to leverage. Clients should carefully consider whether they understand how these products work and whether they can afford to take on this level of risk.*
+_Trading forex and CFDs is complex and carries a high risk of rapid loss due to leverage. Clients should carefully consider whether they understand how these products work and whether they can afford to take on this level of risk._
 
 ## Get In Touch
 
 - **Support** — [support@eazymarkets.com](mailto:support@eazymarkets.com)
 - **Phone** — +44 2046 382535
 - **Head Office** — 89 Church Road, Redfield, Bristol, England, BS5 9JR
-- **Sub Office** — 640 Morrison Street, Edinburgh, EH3 8BL, United Kingdom
+- **Sub Office** — 58 MorrisonStreet, Edinburgh, EH3 8BL, United Kingdom
 - **Client Portal** — [portal.eazymarkets.com](https://portal.eazymarkets.com)
 
 ---

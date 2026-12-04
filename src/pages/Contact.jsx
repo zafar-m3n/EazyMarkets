@@ -13,7 +13,7 @@ const contactCards = [
   {
     icon: "mdi:map-marker-outline",
     title: "Sub Office Address",
-    value: "640 Morrison Street, Edinburgh, EH3 8BL, United Kingdom",
+    value: "58 MorrisonStreet, Edinburgh, EH3 8BL, United Kingdom",
   },
   // {
   //   icon: "mdi:map-marker-outline",
