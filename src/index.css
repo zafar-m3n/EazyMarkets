@@ -14,6 +14,19 @@
 
   --animate-float: float 4s ease-in-out infinite;
   --animate-providers-marquee: providersMarquee 116s linear infinite;
+  --animate-flag-wave: flagWave 1.8s ease-in-out infinite;
+
+  @keyframes flagWave {
+    0%,
+    100% {
+      transform: translateY(0) scaleY(1);
+      filter: brightness(1);
+    }
+    50% {
+      transform: translateY(-1.5px) scaleY(0.94);
+      filter: brightness(1.18);
+    }
+  }
 
   @keyframes float {
     0% {
