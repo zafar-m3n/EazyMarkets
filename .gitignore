@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Claude / AI tooling
+.claude/
+CLAUDE.md
+
+# Markdown files (keep the README only)
+*.md
+*.MD
+!README.md

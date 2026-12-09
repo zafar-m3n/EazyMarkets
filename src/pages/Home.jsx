@@ -11,7 +11,8 @@ const AboutAISection = lazy(() => import("@/components/home/AboutAISection"));
 const FAQSection = lazy(() => import("@/components/home/FAQSection"));
 const CTASection = lazy(() => import("@/components/home/CTASection"));
 
-import AnniversaryOfferPopup from "@/components/AnniversaryOfferPopup";
+// Anniversary popup disabled for the year-end campaign — uncomment to re-enable.
+// import AnniversaryOfferPopup from "@/components/AnniversaryOfferPopup";
 
 const Home = () => {
   const scrollContainerRef = useRef(null);
@@ -32,7 +33,7 @@ const Home = () => {
 
   return (
     <div ref={scrollContainerRef} className="min-h-screen overflow-x-hidden bg-background font-figtree text-text">
-      <AnniversaryOfferPopup />
+      {/* <AnniversaryOfferPopup /> */}
 
       <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
         <div className="absolute -left-32 top-32 h-64 w-64 rounded-full bg-accent-1/10 blur-[120px]" />

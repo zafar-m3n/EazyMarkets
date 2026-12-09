@@ -1,8 +1,16 @@
 import React, { useEffect, lazy, Suspense } from "react";
-import PromotionsHeroSection from "@/components/promotions/PromotionsHeroSection";
-import PromotionsGridSection from "@/components/promotions/PromotionsGridSection";
-import PromotionsLoanInfoSection from "@/components/promotions/PromotionsLoanInfoSection";
-const PromotionsCtaSection = lazy(() => import("@/components/promotions/PromotionsCtaSection"));
+
+// Standard promotions — disabled during the year-end campaign. Uncomment to re-enable.
+// import PromotionsHeroSection from "@/components/promotions/PromotionsHeroSection";
+// import PromotionsGridSection from "@/components/promotions/PromotionsGridSection";
+// import PromotionsLoanInfoSection from "@/components/promotions/PromotionsLoanInfoSection";
+// const PromotionsCtaSection = lazy(() => import("@/components/promotions/PromotionsCtaSection"));
+
+// Year-end campaign (closes 31 December 2026, 23:59 GMT).
+import YearEndHeroSection from "@/components/promotions/YearEndHeroSection";
+import FundedAccountsSection from "@/components/promotions/FundedAccountsSection";
+import TargetCompetitionSection from "@/components/promotions/TargetCompetitionSection";
+const YearEndCtaSection = lazy(() => import("@/components/promotions/YearEndCtaSection"));
 
 const Promotions = () => {
   useEffect(() => {
@@ -17,12 +25,18 @@ const Promotions = () => {
         <div className="absolute bottom-[8%] left-[18%] h-80 w-80 rounded-full bg-accent-1/8 blur-[150px]" />
       </div>
 
-      <PromotionsHeroSection />
-      <PromotionsGridSection />
-      <PromotionsLoanInfoSection />
+      {/* Standard promotions — disabled during the year-end campaign. */}
+      {/* <PromotionsHeroSection /> */}
+      {/* <PromotionsGridSection /> */}
+      {/* <PromotionsLoanInfoSection /> */}
+
+      <YearEndHeroSection />
+      <FundedAccountsSection />
+      <TargetCompetitionSection />
 
       <Suspense fallback={<div className="py-18 md:py-20" />}>
-        <PromotionsCtaSection />
+        {/* <PromotionsCtaSection /> */}
+        <YearEndCtaSection />
       </Suspense>
     </div>
   );
