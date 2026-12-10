@@ -53,8 +53,6 @@ const Home = () => {
 
       <AwardsShowcaseSection />
 
-      <TickerSection scrollContainerRef={scrollContainerRef} sectionAnimation={sectionAnimation} />
-
       <Suspense fallback={<div className="py-16" />}>
         <Welcome />
       </Suspense>
@@ -78,6 +76,9 @@ const Home = () => {
       <Suspense fallback={<div className="py-20" />}>
         <AboutAISection sectionAnimation={sectionAnimation} />
       </Suspense>
+
+      {/* Ticker of AI trading phrases, placed after the AI section it echoes */}
+      <TickerSection scrollContainerRef={scrollContainerRef} sectionAnimation={sectionAnimation} />
 
       <Suspense fallback={<div className="py-20" />}>
         <FAQSection sectionAnimation={sectionAnimation} />

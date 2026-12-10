@@ -22,7 +22,9 @@ function RipplingFlag() {
           style={{
             width: SLICE_WIDTH + 0.4,
             marginRight: -0.4,
-            backgroundImage: `url(${ukFlag})`,
+            // Quoted: in production the small SVG is inlined as a data URL containing ' quotes,
+            // which an unquoted url() can't hold (the flag silently disappeared).
+            backgroundImage: `url("${ukFlag}")`,
             backgroundSize: `${FLAG_WIDTH}px ${FLAG_HEIGHT}px`,
             backgroundPosition: `-${i * SLICE_WIDTH}px 0`,
             animationDelay: `${-i * 0.12}s`,
