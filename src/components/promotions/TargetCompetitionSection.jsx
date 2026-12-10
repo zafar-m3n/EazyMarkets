@@ -3,6 +3,8 @@ import React from "react";
 import AnimatedContent from "@/components/ui/AnimatedContent";
 import PromotionSteps from "@/components/promotions/PromotionSteps";
 import PromotionTerms from "@/components/promotions/PromotionTerms";
+import GoldPartners from "@/components/promotions/GoldPartners";
+import Icon from "@/components/ui/Icon";
 
 const competitionTiers = [
   { tier: "Tier 1", loan: "$25,000", target: "$100,000", bonus: "$2,500" },
@@ -147,6 +149,22 @@ const TargetCompetitionSection = () => {
                     </li>
                   ))}
                 </ul>
+              </div>
+
+              {/* Where winnings can be claimed in gold */}
+              <div className="mt-6 flex flex-col gap-4 rounded-3xl border border-border/85 bg-white/55 p-5 shadow-[0_10px_28px_rgba(31,41,55,0.05)] backdrop-blur-md sm:p-6 md:flex-row md:items-center md:justify-between">
+                <div className="flex items-start gap-3 md:max-w-sm">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-accent-1/12 text-accent-2">
+                    <Icon icon="solar:hand-money-bold" className="text-xl" />
+                  </span>
+                  <div>
+                    <p className="font-semibold text-text">Claim your winnings in gold</p>
+                    <p className="mt-1 text-sm leading-6 text-text/65">
+                      Cash out to your bank, or claim the equal value at a participating showroom.
+                    </p>
+                  </div>
+                </div>
+                <GoldPartners className="w-full md:w-auto md:min-w-105" />
               </div>
 
               <div className="mt-8 space-y-8">

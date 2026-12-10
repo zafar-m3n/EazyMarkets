@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Icon from "@/components/ui/Icon";
 import YearEndCountdown from "@/components/promotions/YearEndCountdown";
+import GoldPartners from "@/components/promotions/GoldPartners";
 
 // Year-end promotions popup for the Home page. Same behaviour as the anniversary popup it replaces:
 // appears 2 seconds after the page loads, closes with the X, Escape or a click outside.
@@ -111,7 +112,10 @@ const YearEndPopup = ({ onOpenChange }) => {
             ))}
           </div>
 
-          <p className="mt-5 text-xs font-medium text-text/60">Offers end in</p>
+          <p className="mt-4 text-xs font-medium text-text/60">Claim competition winnings in gold at</p>
+          <GoldPartners size="sm" className="mt-2" />
+
+          <p className="mt-4 text-xs font-medium text-text/60">Offers end in</p>
           <div className="mt-2">
             <YearEndCountdown compact />
           </div>
