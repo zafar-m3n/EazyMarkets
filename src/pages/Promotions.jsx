@@ -1,16 +1,13 @@
 import React, { useEffect, lazy, Suspense } from "react";
 
-// Standard promotions — disabled during the year-end campaign. Uncomment to re-enable.
-// import PromotionsHeroSection from "@/components/promotions/PromotionsHeroSection";
-// import PromotionsGridSection from "@/components/promotions/PromotionsGridSection";
-// import PromotionsLoanInfoSection from "@/components/promotions/PromotionsLoanInfoSection";
-// const PromotionsCtaSection = lazy(() => import("@/components/promotions/PromotionsCtaSection"));
+// Generic hero and CTA, with the year-end and ongoing promotions side by side in tabs.
+import PromotionsHeroSection from "@/components/promotions/PromotionsHeroSection";
+import PromotionsTabs from "@/components/promotions/PromotionsTabs";
+const PromotionsCtaSection = lazy(() => import("@/components/promotions/PromotionsCtaSection"));
 
-// Year-end campaign (closes 31 December 2026, 23:59 GMT).
-import YearEndHeroSection from "@/components/promotions/YearEndHeroSection";
-import FundedAccountsSection from "@/components/promotions/FundedAccountsSection";
-import TargetCompetitionSection from "@/components/promotions/TargetCompetitionSection";
-const YearEndCtaSection = lazy(() => import("@/components/promotions/YearEndCtaSection"));
+// Year-end campaign hero and CTA — kept for future campaigns. Uncomment to use instead of the generic ones.
+// import YearEndHeroSection from "@/components/promotions/YearEndHeroSection";
+// const YearEndCtaSection = lazy(() => import("@/components/promotions/YearEndCtaSection"));
 
 const Promotions = () => {
   useEffect(() => {
@@ -25,18 +22,15 @@ const Promotions = () => {
         <div className="absolute bottom-[8%] left-[18%] h-80 w-80 rounded-full bg-accent-1/8 blur-[150px]" />
       </div>
 
-      {/* Standard promotions — disabled during the year-end campaign. */}
-      {/* <PromotionsHeroSection /> */}
-      {/* <PromotionsGridSection /> */}
-      {/* <PromotionsLoanInfoSection /> */}
+      <PromotionsHeroSection />
+      {/* <YearEndHeroSection /> */}
 
-      <YearEndHeroSection />
-      <FundedAccountsSection />
-      <TargetCompetitionSection />
+      {/* Year-End Offers (funded accounts, 4X Target Competition) | Ongoing Promotions (offer cards, Loan Program) */}
+      <PromotionsTabs />
 
       <Suspense fallback={<div className="py-18 md:py-20" />}>
-        {/* <PromotionsCtaSection /> */}
-        <YearEndCtaSection />
+        <PromotionsCtaSection />
+        {/* <YearEndCtaSection /> */}
       </Suspense>
     </div>
   );
