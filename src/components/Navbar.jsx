@@ -9,7 +9,7 @@ function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileOpenDropdown, setMobileOpenDropdown] = useState(null);
   const [desktopOpenDropdown, setDesktopOpenDropdown] = useState(null);
-  const [isHeroMode, setIsHeroMode] = useState(false);
+  const [isDarkSectionMode, setIsDarkSectionMode] = useState(false);
   const [isFooterMode, setIsFooterMode] = useState(false);
   const location = useLocation();
 
@@ -66,8 +66,6 @@ function Navbar() {
     },
   ];
 
-  const isHomePage = location.pathname === "/";
-
   const isActive = (path, children = []) => {
     if (location.pathname === path) return true;
     return children.some((child) => location.pathname === child.path);
@@ -75,11 +73,18 @@ function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (!isHomePage) {
-        setIsHeroMode(false);
-      } else {
-        setIsHeroMode(window.scrollY < 300);
-      }
+      const navbarTopOffset = 16;
+      const navbarApproxHeight = 72;
+      const navbarBottom = navbarTopOffset + navbarApproxHeight;
+      const navbarMiddle = navbarTopOffset + navbarApproxHeight / 2;
+
+      // Any section marked data-navbar-theme="dark" (the home hero, the awards band, ...) switches the
+      // navbar to its light-on-dark style while it sits behind the navbar.
+      const overDarkSection = Array.from(document.querySelectorAll('[data-navbar-theme="dark"]')).some((section) => {
+        const rect = section.getBoundingClientRect();
+        return rect.top <= navbarMiddle && rect.bottom >= navbarMiddle;
+      });
+      setIsDarkSectionMode(overDarkSection);
 
       const footer = document.querySelector("footer");
 
@@ -89,9 +94,6 @@ function Navbar() {
       }
 
       const footerRect = footer.getBoundingClientRect();
-      const navbarTopOffset = 16;
-      const navbarApproxHeight = 72;
-      const navbarBottom = navbarTopOffset + navbarApproxHeight;
 
       setIsFooterMode(footerRect.top <= navbarBottom);
     };
@@ -104,7 +106,7 @@ function Navbar() {
       window.removeEventListener("scroll", handleScroll);
       window.removeEventListener("resize", handleScroll);
     };
-  }, [isHomePage]);
+  }, [location.pathname]);
 
   useEffect(() => {
     setMobileMenuOpen(false);
@@ -122,7 +124,7 @@ function Navbar() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const useInvertedNavbar = mobileMenuOpen || (isHomePage && isHeroMode) || isFooterMode;
+  const useInvertedNavbar = mobileMenuOpen || isDarkSectionMode || isFooterMode;
 
   const currentLogo = useInvertedNavbar ? logoDark : logo;
   const navTextClass = useInvertedNavbar ? "text-white" : "text-text";

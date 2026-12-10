@@ -68,7 +68,7 @@ const HeroSection = ({ scrollToFeatures }) => {
   // }, [heroSlides.length]);
 
   return (
-    <section className="relative min-h-svh overflow-hidden bg-[#05080a]">
+    <section data-navbar-theme="dark" className="relative min-h-svh overflow-hidden bg-[#05080a]">
       {/* Photo slide backgrounds — replaced by the waving UK flag. Uncomment to restore.
       <div className="absolute inset-0">
         {heroSlides.map((slide, index) => (

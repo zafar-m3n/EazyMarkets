@@ -1,11 +1,13 @@
 import React, { lazy, Suspense, useRef } from "react";
 import HeroSection from "@/components/home/HeroSection";
 import TickerSection from "@/components/home/TickerSection";
+import AwardsShowcaseSection from "@/components/home/AwardsShowcaseSection";
 
 const Welcome = lazy(() => import("@/components/home/Welcome"));
 const LiquidityProvidersSection = lazy(() => import("@/components/home/LiquidityProvidersSection"));
 const HowItWorksSection = lazy(() => import("@/components/home/HowItWorksSection"));
-const AwardsSection = lazy(() => import("@/components/home/AwardsSection"));
+// Text-only awards section — replaced by AwardsShowcaseSection under the hero. Uncomment to restore.
+// const AwardsSection = lazy(() => import("@/components/home/AwardsSection"));
 const FeaturesSection = lazy(() => import("@/components/home/FeaturesSection"));
 const AboutAISection = lazy(() => import("@/components/home/AboutAISection"));
 const FAQSection = lazy(() => import("@/components/home/FAQSection"));
@@ -43,6 +45,8 @@ const Home = () => {
 
       <HeroSection scrollToFeatures={scrollToFeatures} />
 
+      <AwardsShowcaseSection />
+
       <TickerSection scrollContainerRef={scrollContainerRef} sectionAnimation={sectionAnimation} />
 
       <Suspense fallback={<div className="py-16" />}>
@@ -57,9 +61,9 @@ const Home = () => {
         <HowItWorksSection sectionAnimation={sectionAnimation} />
       </Suspense>
 
-      <Suspense fallback={<div className="py-20" />}>
+      {/* <Suspense fallback={<div className="py-20" />}>
         <AwardsSection sectionAnimation={sectionAnimation} />
-      </Suspense>
+      </Suspense> */}
 
       <Suspense fallback={<div className="py-20" />}>
         <FeaturesSection sectionAnimation={sectionAnimation} />
