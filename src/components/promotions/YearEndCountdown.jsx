@@ -19,7 +19,8 @@ function getTimeLeft() {
   };
 }
 
-const YearEndCountdown = () => {
+// `compact` drops the caption and tightens the boxes, for small spaces like the Home popup.
+const YearEndCountdown = ({ compact = false }) => {
   const [timeLeft, setTimeLeft] = useState(getTimeLeft);
 
   useEffect(() => {
@@ -45,8 +46,10 @@ const YearEndCountdown = () => {
 
   return (
     <div>
-      <p className="text-xs uppercase tracking-[0.2em] text-text/60">Year-end allocation closes 31 December, 23:59 GMT</p>
-      <div className="mt-3 grid max-w-md grid-cols-4 gap-2 sm:gap-3" role="timer" aria-live="off">
+      {!compact && (
+        <p className="text-xs uppercase tracking-[0.2em] text-text/60">Year-end allocation closes 31 December, 23:59 GMT</p>
+      )}
+      <div className={`${compact ? "" : "mt-3 "}grid max-w-md grid-cols-4 gap-2 sm:gap-3`} role="timer" aria-live="off">
         {units.map((unit) => (
           <div
             key={unit.label}
@@ -55,7 +58,11 @@ const YearEndCountdown = () => {
             <p className="text-2xl font-semibold tabular-nums text-text md:text-3xl">
               {String(unit.value).padStart(2, "0")}
             </p>
-            <p className="mt-1 text-[10px] uppercase tracking-[0.18em] text-text/55 sm:text-[11px]">{unit.label}</p>
+            <p
+              className={`mt-1 text-[10px] uppercase text-text/55 ${compact ? "tracking-[0.08em]" : "tracking-[0.18em] sm:text-[11px]"}`}
+            >
+              {unit.label}
+            </p>
           </div>
         ))}
       </div>

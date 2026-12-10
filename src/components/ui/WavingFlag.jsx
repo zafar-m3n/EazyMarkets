@@ -92,18 +92,18 @@ void main() {
 
 function getLayout(width, height) {
   const mobile = width < 768;
-  const w = mobile ? 1.2 : 1.1;
-  const h = (w * width) / 2 / height; // keep the flag at 2:1 in pixels
+  const w = mobile ? 1.5 : 1.1;
+  const h = (w * width) / 2 / height; // keep the flag at 2:1 in pixels (wider on mobile = taller)
   const top = mobile ? 0.97 : 0.92;
-  const x = mobile ? -0.12 : -0.05; // hoist just off the left edge, fly end just past the right
+  const x = mobile ? -0.25 : -0.05; // hoist just off the left edge, fly end just past the right
 
   return {
     rect: [x, top - h, w, h],
     // Desktop: the flag streams across the top of the hero, easing off slightly at the far right
     // (X ramp runs right-to-left) and fading out towards the headline below.
     // Mobile keeps it to the top of the hero.
-    fade: mobile ? [1.25, 0.45, 0.3, 0.6] : [1.2, 0.75, 0.12, 0.42],
-    opacity: mobile ? 0.5 : 0.9,
+    fade: mobile ? [1.25, 0.45, 0.5, 0.66] : [1.2, 0.75, 0.12, 0.42],
+    opacity: mobile ? 0.85 : 0.9,
   };
 }
 

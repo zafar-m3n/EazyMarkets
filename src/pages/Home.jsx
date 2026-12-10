@@ -1,4 +1,4 @@
-import React, { lazy, Suspense, useRef } from "react";
+import React, { lazy, Suspense, useRef, useState } from "react";
 import HeroSection from "@/components/home/HeroSection";
 import TickerSection from "@/components/home/TickerSection";
 import AwardsShowcaseSection from "@/components/home/AwardsShowcaseSection";
@@ -13,11 +13,15 @@ const AboutAISection = lazy(() => import("@/components/home/AboutAISection"));
 const FAQSection = lazy(() => import("@/components/home/FAQSection"));
 const CTASection = lazy(() => import("@/components/home/CTASection"));
 
-// Anniversary popup disabled for the year-end campaign — uncomment to re-enable.
+// Year-end promotions popup and the fixed pill linking to the offers.
+import YearEndPopup from "@/components/YearEndPopup";
+import PromotionsPill from "@/components/PromotionsPill";
+// Anniversary popup, replaced by the year-end popup above — kept for future use.
 // import AnniversaryOfferPopup from "@/components/AnniversaryOfferPopup";
 
 const Home = () => {
   const scrollContainerRef = useRef(null);
+  const [popupOpen, setPopupOpen] = useState(false);
 
   const scrollToFeatures = () => {
     const el = document.getElementById("features");
@@ -36,6 +40,8 @@ const Home = () => {
   return (
     <div ref={scrollContainerRef} className="min-h-screen overflow-x-hidden bg-background font-figtree text-text">
       {/* <AnniversaryOfferPopup /> */}
+      <YearEndPopup onOpenChange={setPopupOpen} />
+      <PromotionsPill hidden={popupOpen} />
 
       <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
         <div className="absolute -left-32 top-32 h-64 w-64 rounded-full bg-accent-1/10 blur-[120px]" />
